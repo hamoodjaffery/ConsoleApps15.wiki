@@ -42,25 +42,25 @@ The Application should:
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 03 | Feet to Miles | feet = 5280 | 1.0 |  | |
-| 04 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 |  | |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | it worked |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | it worked |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 | it worked |
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2  it worked |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609 | it worked |
+| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218 | it worked |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | it worked |
+| 08 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 | it worked |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.281 | it worked |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.562 | it worked |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 0.99 | it worked |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 1.99 | it worked |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | INVALID NUMBER!  | it worked |
+| 02 | Invalid unit | choice = 55 | Error Message | Number must be between 1 and 3 | it worked |
+| 03 | Invalid number | choice = "miles" | Error Message | INVALID NUMBER!  | it worked |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
