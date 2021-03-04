@@ -55,7 +55,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Extension: Used enum class to define weight categories
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+2. Adding a gender option would probably provide more accuracy
+3. Adding the age option will be an added advantage, as the BMI calculator of the NHS
+4. Adding the activity level to personalize the test will be a great thing to add
+5. Adding how to understand the BMI result will be the main thing that users will look for, without its understanding, no user can understand the benefit of the BMI calculator
