@@ -64,8 +64,8 @@ The Application should:
 | 03 | Invalid number | choice = "miles" | Error Message | INVALID NUMBER!  | it worked |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Used the enumeration as an extension.
+2. Adding more units of conversion will enhance the Distance converter app.
+3. Adding an exception handling, if in case the user tries to convert the same unit (Feet to feet).
+4. Poor user's interface.
+5. Adding a length converter will be an added advantage.
