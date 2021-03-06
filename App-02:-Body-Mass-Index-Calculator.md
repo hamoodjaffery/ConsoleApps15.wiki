@@ -50,8 +50,51 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+## Testing: Black Box (30 Marks)
+## Valid Data
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | it worked |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | it worked |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 | it worked |
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2  it worked |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609 | it worked |
+| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218 | it worked |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | it worked |
+| 08 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 | it worked |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.281 | it worked |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.562 | it worked |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 0.99 | it worked |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 1.99 | it worked |
+
+## Invalid Data
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Invalid distance | miles = 1.0m | Error Message | INVALID NUMBER!  | it worked |
+| 02 | Invalid unit | choice = 55 | Error Message | Number must be between 1 and 3 | it worked |
+| 03 | Invalid number | choice = "miles" | Error Message | INVALID NUMBER!  | it worked |## Testing: Black Box (30 Marks)
+## Valid Data
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | it worked |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | it worked |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 | it worked |
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2  it worked |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609 | it worked |
+| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218 | it worked |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | it worked |
+| 08 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 | it worked |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.281 | it worked |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.562 | it worked |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 0.99 | it worked |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 1.99 | it worked |
+
+## Invalid Data
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Invalid distance | miles = 1.0m | Error Message | INVALID NUMBER!  | it worked |
+| 02 | Invalid unit | choice = 55 | Error Message | Number must be between 1 and 3 | it worked |
+| 03 | Invalid number | choice = "miles" | Error Message | INVALID NUMBER!  | it worked |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Extension: Used enum class to define weight categories
