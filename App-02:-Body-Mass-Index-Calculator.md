@@ -54,18 +54,18 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | it worked |
-| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | it worked |
-| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 | it worked |
-| 04 | Feet to Miles | feet = 10560 | 2.0 | 2  it worked |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609 | it worked |
-| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218 | it worked |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | it worked |
-| 08 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 | it worked |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.281 | it worked |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.562 | it worked |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 0.99 | it worked |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 1.99 | it worked |
+| 01 | Weight in Kg and height in cm| Kg = 45.5, height = 152.4 | BMI = 19 | BMI = 19.6. You are normal | it worked |
+| 02 | Weight in Kg and height in cm | Kg = 45.5, height = 154.9| BMI = 18 | BMI = 19. You are normal | it worked |
+| 03 | Weight in Kg and height in cm | Kg = 45.5, height = 157.4| BMI = 18 | BMI = 18.4. You are underweight | it worked |
+| 04 | Weight in Kg and height in cm | Kg = 45.5, height = 160| BMI = 17 | BMI = 17.8. You are underweight | it worked |
+| 05 | Weight in Kg and height in cm | Kg = 45.5, height = 162.5| BMI = 17 | BMI = 17.2. You are underweight | it worked |
+| 06 | Weight in Kg and height in cm | Kg = 45.5, height = 165.1| BMI = 16 | BMI = 16.7. You are underweight | it worked |
+| 07 | Weight in Kg and height in cm | Kg = 45.5, height = 167.6| BMI = 16 | BMI = 16.2. You are underweight | it worked |
+| 08 | Weight in Kg and height in cm | Kg = 45.5, height = 170.1| BMI = 15 | BMI = 15.7. You are underweight | it worked |
+| 09 | Weight in Kg and height in cm | Kg = 45.5, height = 172.7| BMI = 15 | BMI = 15.3. You are underweight | it worked |
+| 10 | Weight in Kg and height in cm | Kg = 45.5, height = 175.2| BMI = 14 | BMI = 14.8. You are underweight | it worked |
+| 11 | Weight in Kg and height in cm | Kg = 45.5, height = 177.8| BMI = 14 | BMI = 14.4. You are underweight | it worked |
+| 12 | Weight in Kg and height in cm | Kg = 45.5, height = 180.3| BMI = 14 | BMI = 14.0 You are underweight | it worked |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
