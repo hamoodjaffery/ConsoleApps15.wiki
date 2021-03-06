@@ -50,7 +50,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
-## Testing: Black Box (30 Marks)
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
@@ -66,13 +65,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 10 | Weight in Kg and height in cm | Kg = 45.5, height = 175.2| BMI = 14 | BMI = 14.8. You are underweight | it worked |
 | 11 | Weight in Kg and height in cm | Kg = 45.5, height = 177.8| BMI = 14 | BMI = 14.4. You are underweight | it worked |
 | 12 | Weight in Kg and height in cm | Kg = 45.5, height = 180.3| BMI = 14 | BMI = 14.0 You are underweight | it worked |
-
-## Invalid Data
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message | INVALID NUMBER!  | it worked |
-| 02 | Invalid unit | choice = 55 | Error Message | Number must be between 1 and 3 | it worked |
-| 03 | Invalid number | choice = "miles" | Error Message | INVALID NUMBER!  | it worked |
+| 11 | Weight in Kg and height in cm| Kg = 45.5, height = 182.8| BMI = 13 | BMI = 13.6. You are underweight | it worked |
+| 12 | Weight in Kg and height in cm | Kg = 45.5, height = 185.4| BMI = 13 | BMI = 13.2. You are underweight | it worked |
+| 13 | Weight in Kg and height in cm | Kg = 45.5, height = 187.9| BMI = 12 | BMI = 12.9. You are underweight | it worked |
+| 14 | Weight in Kg and height in cm | Kg = 45.5, height = 190.5| BMI = 12 | BMI = 12.5. You are underweight | it worked |
+| 15 | Weight in Kg and height in cm | Kg = 45.5, height = 193| BMI = 12 | BMI = 12.2. You are underweight | it worked |
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
