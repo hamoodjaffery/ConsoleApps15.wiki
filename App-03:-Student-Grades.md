@@ -23,8 +23,8 @@ The first version of this application will allow a tutor to enter a single mark 
 *to be inserted by the student*
 ### UML: Class Diagram (16 Marks)
 <img src="https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/Student%20Grades%20Class%20Diagram.png" />
-## Testing
-### Example Screen Shots (36 Marks)
+
+(36 Marks)
 <img src="https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/Analyze%20grade%20screenshot.PNG" />
 <img src="https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20console%20screenshot.PNG" />
 <img src="https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/Homepage%20screenshot.PNG" />
