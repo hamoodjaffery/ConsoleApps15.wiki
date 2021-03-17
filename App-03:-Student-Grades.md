@@ -33,8 +33,10 @@ Example Screenshots(36 Marks)
 
 ### Results of Unit Testing (44 Marks)
 <img src="https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/Student%20Grades%20unit%20testing.PNG" />
+
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
+
+
 1. The app only displays the student's name along with their marks. Adding more details of the student like a unique id, date of birth will make the application more realistic.
 2. Enum grade class was created as an extension.
 3. Adding the feature of the current time & date when printing out the details will give the application a more user-friendly look.
