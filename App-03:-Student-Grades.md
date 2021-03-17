@@ -35,8 +35,8 @@ Example Screenshots(36 Marks)
 <img src="https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/Student%20Grades%20unit%20testing.PNG" />
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. The app only displays the student's name along with their marks. Adding more details of the student like a unique id, date of birth will make the application more realistic.
+2. Enum grade class was created as an extension.
+3. Adding the feature of the current time & date when printing out the details will give the application a more user-friendly look.
+4. For the Grade Profile, along with the percentage of students, adding what number of students has achieved a specific grade will make the application more realistic. 
+5. The application is too short/limited in terms of providing the details. No subject/module details, number of students enrolled in a specific module, for what modules marks are given for, etc. As per the application's functionality, the tutor will input student marks and print out the stats or the grade profile, without any additional details mentioned above, which makes the app very basic. 
