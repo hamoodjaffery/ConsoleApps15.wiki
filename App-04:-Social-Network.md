@@ -26,10 +26,11 @@ The user can:-
 <img src="https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/App%2004%20Use%20Case%20Diagram.jpg" />
 
 ### UML: Class Diagram (16 Marks)
-<img src="https://https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Class%20diagram.jpg" />
+<img src="https://https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Class%20diagram.jpg"/>
 
 ## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+<img src="https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/app%2004%20console%20screenshot.png"/>
+
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
