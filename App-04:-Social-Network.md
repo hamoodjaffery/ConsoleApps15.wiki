@@ -34,7 +34,7 @@ The user can:-
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
+
 1. Currently, the application is very limited, fulfilling only the basic requirements of a social networking app (Message post, Photo post, likes, unlikes, comments and news feed.
 2. It would be better if the app was able to add friends and then use the above mentioned features, and that would at least make the app look realistic.
 3. Would have been better if we had completed all the requirements on both, the console and the web version. As of now, some features were added using the console version, while others were done using the web version, which makes it a bit confusing to understand the overall coding process.
