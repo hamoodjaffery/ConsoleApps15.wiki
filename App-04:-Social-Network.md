@@ -25,14 +25,14 @@ The user can:-
 ### UML: Use Case Diagram (16 marks)
 *to be inserted by the student*
 ### UML: Class Diagram (14 marks)
-
 ![Case Diagram]
- <img src="https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/App%2004%20Use%20Case%20Diagram.jpg" />
-
-![Class Diagram](https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Class%20diagram.jpg)
-## Testing (18 marks)
 
 <img src="https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/app%2004%20console%20screenshot.png" />
+ 
+
+
+
+
 
 ### Black Box Testing
 *NONE*
