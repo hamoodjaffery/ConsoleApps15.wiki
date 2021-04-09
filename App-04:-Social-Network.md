@@ -28,7 +28,7 @@ The user can:-
 
 ![Class Diagram](https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Class%20diagram.jpg)
 ## Testing (18 marks)
-(https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/app%2004%20console%20screenshot.png)
+img src = ("https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/app%2004%20console%20screenshot.png")
 
 ### Black Box Testing
 *NONE*
