@@ -11,19 +11,18 @@ Come back from Easter with a selected game outline.   You can start the game fro
    
 ![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
 # General Requirements (16 Marks) 
-*The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
 
-The game must contain the following general features
-1. The player can move a character around the screen to accomplish some objective.
-2. Other moving objects/characters will try to stop the player accomplishing their objective.
-2. As the player proceeds their score can be increased by certain acts.
-3. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
-4. There should be graphical setting or background for the game.
-5. The game should contain collision detection between the player object and other objects such as fixed objects such as walls, trees, rocks.
-6. Two extra features that extent/improve the general requirements such as animated characters, rotation, movement in all directions, sound effects, music.
+1. The player will move the jet fighter around the sky and is required to collect diamonds.
+2. Stones will be falling from the sky, and the player has to save the jet from the stones falling onto it. 
+3. Player's score will increase depending on the distance they can cover without getting hit by the stone. The longer the distance, the more the score! Collecting diamonds will also increase the player's score.
+4. Each falling stone on the jet will decrease the health of the jet.
+5. A graphical cloud image will be used as the game's background.
+6. The game should contain collision detection between the player object and other objects such as fixed objects, rocks.
+7. A few extra features including, an animated jet fighter, sound effects, rotation with movements in all directions will be done.
 
 #  Extra Features
 By far the simplest game to go for is one where each sprite is simply a single image, and the player controlling the player sprite can only move in 2 or 4 directions.  The following extra features are ranked in order of difficulty.
+
 1. Player or other Sprite moves in all directions.
 2. Sprites with a single animation
 3. Sprites with one animation for each of 4 directions.
