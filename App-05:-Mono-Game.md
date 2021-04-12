@@ -12,8 +12,8 @@ Come back from Easter with a selected game outline.   You can start the game fro
 ![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
 # General Requirements (16 Marks) 
 
-1. The player will move the jet fighter around the sky and is required to collect diamonds.
-2. Stones will be falling from the sky, and the player has to save the jet from the stones falling onto it. 
+1. The player will move the jet fighter around the sky and is required to collect the diamonds.
+2. Stones will be falling from the sky and from other directions too, the player has to save the jet from the stones falling onto it. 
 3. Player's score will increase depending on the distance they can cover without getting hit by the stone. The longer the distance, the more the score! Collecting diamonds will also increase the player's score.
 4. Each falling stone on the jet will decrease the health of the jet.
 5. A graphical cloud image will be used as the game's background.
