@@ -33,7 +33,8 @@ By far the simplest game to go for is one where each sprite is simply a single i
 PLEASE GET A GAME WORKING WITH SIMPLE SPRITES FIRST AND THEN ADD ONE OR MORE OF THESE EXTENSIONS.
 The majority of the marks > 70% are for a simple working game.
 # Game Use Case Diagram (16 Marks)
-*This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
+https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/App%2005%20Documentation.pdf
+
 # Game Class Diagram
 ## Initial Software Design (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
