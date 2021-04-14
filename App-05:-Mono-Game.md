@@ -33,6 +33,9 @@ By far the simplest game to go for is one where each sprite is simply a single i
 PLEASE GET A GAME WORKING WITH SIMPLE SPRITES FIRST AND THEN ADD ONE OR MORE OF THESE EXTENSIONS.
 The majority of the marks > 70% are for a simple working game.
 # Game Use Case Diagram (16 Marks)
+
+<img src="https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/App%2005%20Use%20Case.png" />
+
 https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Docs/App%2005%20Documentation1.pdf
 
 # Game Class Diagram
