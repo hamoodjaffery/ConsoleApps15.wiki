@@ -55,6 +55,7 @@ https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Doc
 
 ## Game Walkthrough (46 Marks awarded in Testing)
 *A live demonstration of winning the game is done*
+
 *A live demonstration of loosing the game is done*
 
 # Evaluation (20 Marks)
