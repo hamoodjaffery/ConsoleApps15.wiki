@@ -43,8 +43,6 @@ https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Doc
 # Game Class Diagram (20 Marks)
 <img src="https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20Class%20Diagram.jpg" />
 
-*This must be reverse engineered after coding is completed*
-
 # Game Testing
 ## Example Finished Game
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
