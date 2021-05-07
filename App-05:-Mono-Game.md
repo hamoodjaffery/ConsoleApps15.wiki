@@ -41,6 +41,7 @@ The majority of the marks > 70% are for a simple working game.
 https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Docs/App%2005%20Documentation1.pdf
 
 # Game Class Diagram (20 Marks)
+<img src="https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20Class%20Diagram.jpg" />
 
 *This must be reverse engineered after coding is completed*
 
