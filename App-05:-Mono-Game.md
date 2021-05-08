@@ -43,6 +43,12 @@ https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Doc
 # Game Class Diagram (20 Marks)
 <img src="https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20Class%20Diagram.jpg" />
 
+                                    ### Gameclass and Controllers ###
+<img src="https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/Game%20class%20and%20Controllers.jpg" />
+
+                                    ### Sprites using inheritance ###
+<img src="https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/Sprites%20using%20inheritance.jpg" />
+
 ## Screen Shots (16 Marks)
              Main game screenshot
 <img src="https://github.com/hamoodjaffery/ConsoleApps15/blob/master/ConsoleAppProject/Images/app05%20screenshot%20score.PNG" />
